@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: ican-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn cloud_server:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PUSH_TOKEN
+        sync: false
+      - key: CLOUD_MAX_RECORDS
+        value: "500"
+
+  - type: web
+    name: ican-frontend
+    runtime: static
+    rootDir: frontend
+    plan: free
+    buildCommand: ""
+    staticPublishPath: .

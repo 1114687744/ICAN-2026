@@ -1,0 +1,68 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:mmbiz.qpic.cn)",
+      "WebSearch",
+      "Skill(zcf:init-project)",
+      "Bash(obsidian vaults)",
+      "Bash(obsidian list)",
+      "Bash(obsidian vault *)",
+      "Bash(obsidian create *)",
+      "Skill(update-config)",
+      "Bash(obsidian read *)",
+      "Bash(winget install *)",
+      "Bash(\"/c/Users/31639/AppData/Local/Microsoft/WinGet/Packages/oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe/poppler-25.07.0/Library/bin/pdftoppm.exe\" -r 150 -png \"D:/31639/Competition/ICAN/hardware/DP2026_SCM/SCH_V40.pdf\" /tmp/sch_v40)",
+      "Read(//d/tmp/**)",
+      "Bash(cp /tmp/sch_v40-1.png \"D:/31639/Competition/ICAN/hardware/sch_v40-1.png\")",
+      "Bash(cp /tmp/sch_v40-2.png \"D:/31639/Competition/ICAN/hardware/sch_v40-2.png\")",
+      "Bash(cp /tmp/sch_v40-3.png \"D:/31639/Competition/ICAN/hardware/sch_v40-3.png\")",
+      "Bash(/c/Users/31639/AppData/Local/Microsoft/WinGet/Packages/oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe/poppler-25.07.0/Library/bin/pdftoppm.exe *)",
+      "Bash(/c/Users/31639/AppData/Local/Microsoft/WinGet/Packages/oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe/poppler-25.07.0/Library/bin/pdftotext.exe *)",
+      "Bash(\"/c/Users/31639/AppData/Local/Microsoft/WinGet/Packages/oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe/poppler-25.07.0/Library/bin/pdftotext.exe\" \"D:/31639/Competition/ICAN/hardware/DP2026_SCM/SCH_V31.pdf\" -)",
+      "Bash(python3 *)",
+      "Bash(py *)",
+      "Bash(cmd *)",
+      "Read(//c/Users/31639/AppData/Local/Programs/Python//**)",
+      "Read(//c/Users/31639/AppData/Local/Microsoft/WindowsApps/**)",
+      "Read(//c/Users/31639/**)",
+      "Bash($PYTHON *)",
+      "Bash(claude mcp *)",
+      "Bash(kill %1)",
+      "WebFetch(domain:context7.com)",
+      "Bash(obsidian help *)",
+      "Bash(obsidian daily:read *)",
+      "Bash(obsidian search *)",
+      "Bash(data_store.py)",
+      "Bash(obsidian daily:append content=\"\\\\n## ICAN 竞赛进度（2026-05-10）\\\\n\\\\n**今日状态：** 无新进展\\\\n\\\\n**当前完成情况：**\\\\n- [x] Task 1：Python 环境搭建与串口验证\\\\n- [x] Task 2：单片机串口输出程序\\\\n- [ ] Task 3：数据持久化（下一步）\\\\n\\\\n**下一步：** 推进 Task 3，创建 `data_store.py` 和对应测试\")",
+      "Bash(obsidian daily:append *)",
+      "Bash(obsidian daily:path *)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "Bash(rm -f data.json)",
+      "Bash(SERIAL_PORT=MOCK PYTHONIOENCODING=utf-8 python server.py)",
+      "Bash(powershell.exe *)",
+      "Bash(netstat -ano)",
+      "Bash(SERIAL_PORT=MOCK python *)",
+      "Bash(/c/Users/31639/AppData/Local/Programs/Python/Python314/python -m pytest tests/test_cloud_server.py -v)",
+      "Bash(/c/Users/31639/AppData/Local/Programs/Python/Python314/python -m pytest tests/ -v)",
+      "Bash(PUSH_TOKEN=test-token-123 CLOUD_DATA_PATH=/tmp/cloud_data.json CLOUD_MAX_RECORDS=500 python -c \"from cloud_server import app; app.run\\(host='0.0.0.0', port=6000, use_reloader=False\\)\")",
+      "Bash(CLOUD_API_BASE=http://localhost:6000 PUSH_TOKEN=test-token-123 SERIAL_PORT=MOCK FLASK_RUN_PORT=5000 python server.py)",
+      "Bash(command -v gh)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"D:/31639/Competition/ICAN/.claude/sync_to_obsidian.py\"",
+            "timeout": 30,
+            "statusMessage": "同步到 Obsidian..."
+          }
+        ]
+      }
+    ]
+  }
+}

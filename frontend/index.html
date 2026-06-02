@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020617">
+  <title>AI 仓库环境智能管理系统</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-temp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+      </symbol>
+      <symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </symbol>
+      <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+      </symbol>
+      <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="10" rx="2"/>
+        <circle cx="12" cy="5" r="2"/>
+        <path d="M12 7v4M8 16h.01M16 16h.01"/>
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+      </symbol>
+      <symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+      </symbol>
+      <symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+        <path d="M9 22V12h6v10"/>
+      </symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+        <path d="M12 9v4M12 17h.01"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="page">
+    <header class="topbar" role="banner">
+      <div class="brand">
+        <span class="brand-mark"><svg class="icon-md"><use href="#i-logo"/></svg></span>
+        <div class="brand-text">
+          <h1>AI 仓库环境智能管理系统</h1>
+          <p class="subtitle">智慧仓储环境监管平台 · 面向中小制造与仓储企业的实时数据中枢</p>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <button type="button" class="btn-config" id="btn-config" aria-label="配置仓库">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+          <span id="profile-summary">未配置仓库</span>
+        </button>
+        <div class="status-pill" id="status">
+          <span class="dot"></span><span class="status-text">连接中</span>
+        </div>
+        <div class="meta-item">
+          <svg class="icon-sm"><use href="#i-clock"/></svg>
+          <span>更新于 <span id="last-update" class="mono">--</span></span>
+        </div>
+        <div class="meta-item">
+          <svg class="icon-sm"><use href="#i-database"/></svg>
+          <span><span id="record-count" class="mono">0</span> 条样本</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid" role="main">
+      <section class="card metric metric-temp" aria-labelledby="lbl-temp">
+        <header class="metric-head">
+          <span class="metric-icon"><svg class="icon-md"><use href="#i-temp"/></svg></span>
+          <div class="metric-title">
+            <span class="label" id="lbl-temp">温度</span>
+            <span class="sub">DS18B20 · °C</span>
+          </div>
+          <span class="badge" id="temp-badge" aria-live="polite">--</span>
+        </header>
+        <div class="metric-value">
+          <span class="value mono" id="temp" aria-live="polite">--</span>
+          <span class="unit">°C</span>
+        </div>
+        <div class="metric-foot">
+          <span>min <strong class="mono" id="temp-min">--</strong></span>
+          <span>avg <strong class="mono" id="temp-avg">--</strong></span>
+          <span>max <strong class="mono" id="temp-max">--</strong></span>
+        </div>
+      </section>
+
+      <section class="card metric metric-light" aria-labelledby="lbl-light">
+        <header class="metric-head">
+          <span class="metric-icon"><svg class="icon-md"><use href="#i-light"/></svg></span>
+          <div class="metric-title">
+            <span class="label" id="lbl-light">光照</span>
+            <span class="sub">PCF8591 · ADC 0–255</span>
+          </div>
+          <span class="badge" id="light-badge" aria-live="polite">--</span>
+        </header>
+        <div class="metric-value">
+          <span class="value mono" id="light" aria-live="polite">--</span>
+          <span class="unit">ADC</span>
+        </div>
+        <div class="metric-foot">
+          <span>min <strong class="mono" id="light-min">--</strong></span>
+          <span>avg <strong class="mono" id="light-avg">--</strong></span>
+          <span>max <strong class="mono" id="light-max">--</strong></span>
+        </div>
+      </section>
+
+      <section class="card advice" aria-labelledby="lbl-advice">
+        <header class="card-head">
+          <span class="card-icon advice-icon"><svg class="icon-md"><use href="#i-bot"/></svg></span>
+          <div class="card-title">
+            <span class="label" id="lbl-advice">AI 管理建议</span>
+            <span class="sub">DeepSeek · deepseek-chat</span>
+          </div>
+          <span class="badge badge-pulse" id="advice-status">分析中</span>
+        </header>
+        <p id="advice" class="advice-text" aria-live="polite">等待第一条采集数据…</p>
+      </section>
+
+      <section class="card chart" aria-labelledby="lbl-chart">
+        <header class="card-head">
+          <span class="card-icon chart-icon"><svg class="icon-md"><use href="#i-pulse"/></svg></span>
+          <div class="card-title">
+            <span class="label" id="lbl-chart">历史趋势</span>
+            <span class="sub">最近 20 条 · 双轴折线</span>
+          </div>
+          <div class="legend">
+            <span class="legend-item"><i class="dot dot-temp"></i>温度</span>
+            <span class="legend-item"><i class="dot dot-light"></i>光照</span>
+          </div>
+        </header>
+        <div class="chart-wrap"><canvas id="chart"></canvas></div>
+      </section>
+
+      <section class="card events" aria-labelledby="lbl-events">
+        <header class="card-head">
+          <span class="card-icon events-icon"><svg class="icon-md"><use href="#i-alert"/></svg></span>
+          <div class="card-title">
+            <span class="label" id="lbl-events">告警事件</span>
+            <span class="sub">阈值越界自动记录 · 最近 8 条</span>
+          </div>
+          <span class="badge" id="events-count">0</span>
+        </header>
+        <ul id="events-list" class="events-list" aria-live="polite">
+          <li class="events-empty">暂无告警，环境运行正常</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="bottombar">
+      <span>每 <span class="mono">30</span> 秒自动刷新 · <span class="mono" id="next-refresh">30</span>s 后下一次更新</span>
+      <span class="version mono">v0.6 · MOCK</span>
+    </footer>
+  </div>
+
+  <div class="modal" id="modal-config" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-mask" data-close></div>
+    <div class="modal-panel">
+      <header class="modal-head">
+        <h2 id="modal-title">配置仓库画像</h2>
+        <button type="button" class="modal-close" data-close aria-label="关闭">×</button>
+      </header>
+      <p class="modal-hint">不同仓库的安全区间和处置策略差异巨大，填写真实情况后，前端告警阈值与 AI 建议会按本仓库定制。</p>
+      <form id="form-config" class="modal-form">
+        <label class="field">
+          <span class="field-label">仓库名称</span>
+          <input type="text" name="name" maxlength="40" placeholder="如：A 区锂电池仓 / 中央药品库" required>
+        </label>
+        <div class="field-row">
+          <label class="field">
+            <span class="field-label">温度安全区间下限 (°C)</span>
+            <input type="number" name="tempMin" step="0.5" placeholder="如 2" required>
+          </label>
+          <label class="field">
+            <span class="field-label">上限 (°C)</span>
+            <input type="number" name="tempMax" step="0.5" placeholder="如 25" required>
+          </label>
+        </div>
+        <label class="field">
+          <span class="field-label">光照偏好</span>
+          <select name="lightPref" required>
+            <option value="indifferent">不敏感（普通仓储）</option>
+            <option value="avoid">怕光（药品/化工/锂电）</option>
+            <option value="prefer">需要充足光照（人工分拣区）</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">补充说明（可选）</span>
+          <textarea name="notes" maxlength="300" rows="3" placeholder="如：存放锂电池及消防危化品，禁明火，要求恒温恒湿。"></textarea>
+        </label>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close>取消</button>
+          <button type="submit" class="btn btn-primary">保存并应用</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

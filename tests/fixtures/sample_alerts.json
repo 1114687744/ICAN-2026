@@ -1,0 +1,722 @@
+[
+  {
+    "temperature": 22.1,
+    "light": 98,
+    "timestamp": "2026-06-01T14:00:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.9,
+    "light": 127,
+    "timestamp": "2026-06-01T14:00:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.3,
+    "light": 92,
+    "timestamp": "2026-06-01T14:01:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.9,
+    "light": 143,
+    "timestamp": "2026-06-01T14:01:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 145,
+    "timestamp": "2026-06-01T14:02:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.9,
+    "light": 127,
+    "timestamp": "2026-06-01T14:02:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 150,
+    "timestamp": "2026-06-01T14:03:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.8,
+    "light": 135,
+    "timestamp": "2026-06-01T14:03:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.8,
+    "light": 87,
+    "timestamp": "2026-06-01T14:04:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.7,
+    "light": 95,
+    "timestamp": "2026-06-01T14:04:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.8,
+    "light": 92,
+    "timestamp": "2026-06-01T14:05:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.3,
+    "light": 143,
+    "timestamp": "2026-06-01T14:05:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.3,
+    "light": 129,
+    "timestamp": "2026-06-01T14:06:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 144,
+    "timestamp": "2026-06-01T14:06:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.5,
+    "light": 103,
+    "timestamp": "2026-06-01T14:07:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.8,
+    "light": 86,
+    "timestamp": "2026-06-01T14:07:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 103,
+    "timestamp": "2026-06-01T14:08:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.9,
+    "light": 101,
+    "timestamp": "2026-06-01T14:08:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.6,
+    "light": 89,
+    "timestamp": "2026-06-01T14:09:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.0,
+    "light": 93,
+    "timestamp": "2026-06-01T14:09:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 24.3,
+    "light": 154,
+    "timestamp": "2026-06-01T14:10:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 24.6,
+    "light": 87,
+    "timestamp": "2026-06-01T14:10:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 24.8,
+    "light": 159,
+    "timestamp": "2026-06-01T14:11:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 25.5,
+    "light": 122,
+    "timestamp": "2026-06-01T14:11:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 25.9,
+    "light": 136,
+    "timestamp": "2026-06-01T14:12:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 26.3,
+    "light": 90,
+    "timestamp": "2026-06-01T14:12:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 27.2,
+    "light": 86,
+    "timestamp": "2026-06-01T14:13:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 27.7,
+    "light": 114,
+    "timestamp": "2026-06-01T14:13:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 27.9,
+    "light": 103,
+    "timestamp": "2026-06-01T14:14:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 28.6,
+    "light": 89,
+    "timestamp": "2026-06-01T14:14:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 29.3,
+    "light": 150,
+    "timestamp": "2026-06-01T14:15:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 29.6,
+    "light": 118,
+    "timestamp": "2026-06-01T14:15:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 30.0,
+    "light": 126,
+    "timestamp": "2026-06-01T14:16:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 30.6,
+    "light": 85,
+    "timestamp": "2026-06-01T14:16:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 31.0,
+    "light": 133,
+    "timestamp": "2026-06-01T14:17:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 31.6,
+    "light": 90,
+    "timestamp": "2026-06-01T14:17:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 31.9,
+    "light": 91,
+    "timestamp": "2026-06-01T14:18:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 32.7,
+    "light": 99,
+    "timestamp": "2026-06-01T14:18:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 33.0,
+    "light": 119,
+    "timestamp": "2026-06-01T14:19:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 33.3,
+    "light": 148,
+    "timestamp": "2026-06-01T14:19:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 34.0,
+    "light": 155,
+    "timestamp": "2026-06-01T14:20:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 33.3,
+    "light": 80,
+    "timestamp": "2026-06-01T14:20:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 33.0,
+    "light": 95,
+    "timestamp": "2026-06-01T14:21:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 32.6,
+    "light": 82,
+    "timestamp": "2026-06-01T14:21:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 32.7,
+    "light": 123,
+    "timestamp": "2026-06-01T14:22:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 31.8,
+    "light": 148,
+    "timestamp": "2026-06-01T14:22:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 31.6,
+    "light": 138,
+    "timestamp": "2026-06-01T14:23:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 31.4,
+    "light": 129,
+    "timestamp": "2026-06-01T14:23:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 30.6,
+    "light": 84,
+    "timestamp": "2026-06-01T14:24:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 30.2,
+    "light": 106,
+    "timestamp": "2026-06-01T14:24:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.7,
+    "light": 131,
+    "timestamp": "2026-06-01T14:25:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 153,
+    "timestamp": "2026-06-01T14:25:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.8,
+    "light": 156,
+    "timestamp": "2026-06-01T14:26:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 121,
+    "timestamp": "2026-06-01T14:26:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.8,
+    "light": 86,
+    "timestamp": "2026-06-01T14:27:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 102,
+    "timestamp": "2026-06-01T14:27:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.6,
+    "light": 104,
+    "timestamp": "2026-06-01T14:28:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.4,
+    "light": 86,
+    "timestamp": "2026-06-01T14:28:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.3,
+    "light": 118,
+    "timestamp": "2026-06-01T14:29:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 104,
+    "timestamp": "2026-06-01T14:29:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.6,
+    "light": 129,
+    "timestamp": "2026-06-01T14:30:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.6,
+    "light": 129,
+    "timestamp": "2026-06-01T14:30:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 138,
+    "timestamp": "2026-06-01T14:31:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.0,
+    "light": 92,
+    "timestamp": "2026-06-01T14:31:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.1,
+    "light": 149,
+    "timestamp": "2026-06-01T14:32:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.7,
+    "light": 145,
+    "timestamp": "2026-06-01T14:32:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.8,
+    "light": 144,
+    "timestamp": "2026-06-01T14:33:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.7,
+    "light": 94,
+    "timestamp": "2026-06-01T14:33:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 113,
+    "timestamp": "2026-06-01T14:34:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 137,
+    "timestamp": "2026-06-01T14:34:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.5,
+    "light": 224,
+    "timestamp": "2026-06-01T14:35:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.5,
+    "light": 223,
+    "timestamp": "2026-06-01T14:35:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.4,
+    "light": 223,
+    "timestamp": "2026-06-01T14:36:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.1,
+    "light": 233,
+    "timestamp": "2026-06-01T14:36:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 233,
+    "timestamp": "2026-06-01T14:37:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.2,
+    "light": 225,
+    "timestamp": "2026-06-01T14:37:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.8,
+    "light": 230,
+    "timestamp": "2026-06-01T14:38:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.6,
+    "light": 237,
+    "timestamp": "2026-06-01T14:38:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.3,
+    "light": 238,
+    "timestamp": "2026-06-01T14:39:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.3,
+    "light": 227,
+    "timestamp": "2026-06-01T14:39:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 221,
+    "timestamp": "2026-06-01T14:40:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.2,
+    "light": 235,
+    "timestamp": "2026-06-01T14:40:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.4,
+    "light": 228,
+    "timestamp": "2026-06-01T14:41:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.7,
+    "light": 245,
+    "timestamp": "2026-06-01T14:41:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.1,
+    "light": 242,
+    "timestamp": "2026-06-01T14:42:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.7,
+    "light": 230,
+    "timestamp": "2026-06-01T14:42:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 243,
+    "timestamp": "2026-06-01T14:43:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 240,
+    "timestamp": "2026-06-01T14:43:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.3,
+    "light": 238,
+    "timestamp": "2026-06-01T14:44:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.3,
+    "light": 229,
+    "timestamp": "2026-06-01T14:44:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.4,
+    "light": 136,
+    "timestamp": "2026-06-01T14:45:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.6,
+    "light": 150,
+    "timestamp": "2026-06-01T14:45:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.0,
+    "light": 150,
+    "timestamp": "2026-06-01T14:46:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 135,
+    "timestamp": "2026-06-01T14:46:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.0,
+    "light": 153,
+    "timestamp": "2026-06-01T14:47:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.1,
+    "light": 158,
+    "timestamp": "2026-06-01T14:47:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.9,
+    "light": 99,
+    "timestamp": "2026-06-01T14:48:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 83,
+    "timestamp": "2026-06-01T14:48:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.3,
+    "light": 91,
+    "timestamp": "2026-06-01T14:49:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.8,
+    "light": 109,
+    "timestamp": "2026-06-01T14:49:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 105,
+    "timestamp": "2026-06-01T14:50:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.2,
+    "light": 146,
+    "timestamp": "2026-06-01T14:50:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.1,
+    "light": 101,
+    "timestamp": "2026-06-01T14:51:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.0,
+    "light": 139,
+    "timestamp": "2026-06-01T14:51:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.8,
+    "light": 88,
+    "timestamp": "2026-06-01T14:52:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.7,
+    "light": 136,
+    "timestamp": "2026-06-01T14:52:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.4,
+    "light": 143,
+    "timestamp": "2026-06-01T14:53:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.3,
+    "light": 121,
+    "timestamp": "2026-06-01T14:53:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.7,
+    "light": 126,
+    "timestamp": "2026-06-01T14:54:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.2,
+    "light": 129,
+    "timestamp": "2026-06-01T14:54:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.4,
+    "light": 137,
+    "timestamp": "2026-06-01T14:55:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.7,
+    "light": 106,
+    "timestamp": "2026-06-01T14:55:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.5,
+    "light": 139,
+    "timestamp": "2026-06-01T14:56:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 118,
+    "timestamp": "2026-06-01T14:56:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 24.0,
+    "light": 110,
+    "timestamp": "2026-06-01T14:57:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.7,
+    "light": 117,
+    "timestamp": "2026-06-01T14:57:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.1,
+    "light": 86,
+    "timestamp": "2026-06-01T14:58:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.9,
+    "light": 118,
+    "timestamp": "2026-06-01T14:58:30",
+    "ai_advice": null
+  },
+  {
+    "temperature": 23.8,
+    "light": 99,
+    "timestamp": "2026-06-01T14:59:00",
+    "ai_advice": null
+  },
+  {
+    "temperature": 22.4,
+    "light": 102,
+    "timestamp": "2026-06-01T14:59:30",
+    "ai_advice": null
+  }
+]

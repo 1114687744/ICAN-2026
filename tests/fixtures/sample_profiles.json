@@ -1,0 +1,30 @@
+[
+  {
+    "name": "中央药品库",
+    "tempMin": 2,
+    "tempMax": 25,
+    "lightPref": "avoid",
+    "notes": "GSP 合规要求，存放疫苗、抗生素及光敏药品，温度严格 2~25°C，避免阳光直射。"
+  },
+  {
+    "name": "A 区锂电池仓",
+    "tempMin": 15,
+    "tempMax": 25,
+    "lightPref": "avoid",
+    "notes": "存放 18650 锂电池及消防危化品，禁明火，要求恒温恒湿，光照偏暗以延缓壳体老化。"
+  },
+  {
+    "name": "生鲜冷藏区",
+    "tempMin": 0,
+    "tempMax": 4,
+    "lightPref": "indifferent",
+    "notes": "肉禽水产生鲜，必须维持 0~4°C 冷链，超出 4°C 即触发货损风险。"
+  },
+  {
+    "name": "B2 普通仓",
+    "tempMin": 10,
+    "tempMax": 30,
+    "lightPref": "prefer",
+    "notes": "人工分拣区，需要充足光照保证作业准确率，存放包装箱与服装。"
+  }
+]

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 环境变量与密钥
+backend/.env
+.env
+
+# 运行时数据
+backend/data.json
+
+# Keil 编译产物
+hardware/Listings/
+hardware/Objects/
+hardware/*.uvgui.*
+hardware/*.bak
+hardware/*.lst
+hardware/*.obj
+hardware/*.hex
+hardware/*.lnp
+hardware/*.plg
+
+# 蓝桥杯开发包附带的工具安装包（GitHub 拒收 >100MB 文件）
+hardware/DP2026_SCM/Tools/

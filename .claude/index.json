@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-05-07T20:21:41+08:00",
+  "project_root": "D:/31639/Competition/ICAN",
+  "project_name": "ICAN 竞赛项目",
+  "scan_summary": {
+    "total_files_estimated": 7,
+    "files_scanned": 5,
+    "files_ignored": 1,
+    "coverage_percent": 71,
+    "truncated": false,
+    "truncation_reason": null,
+    "note": "已扫描：CLAUDE.md、比赛简介/通知.pdf（路径记录）、docs/specs/design.md、docs/plans/实施计划.md、.claude/index.json。忽略：比赛简介/640.webp（二进制图片）。源代码模块（hardware/backend/frontend/business/tests）均待创建。"
+  },
+  "ignored_stats": {
+    "by_rule": [
+      "*.webp（二进制图片，仅记录路径）"
+    ],
+    "top_skipped_dirs": []
+  },
+  "modules": [
+    {
+      "path": "比赛简介",
+      "type": "resource",
+      "language": "N/A",
+      "entry_file": null,
+      "interface_files": [],
+      "test_dirs": [],
+      "config_files": [],
+      "data_model_files": [],
+      "important_paths": [
+        "比赛简介/组委会发08-关于举办2026年iCAN大学生创新创业大赛AI-OPC超级个体挑战赛的通知.pdf"
+      ],
+      "coverage_summary": "含竞赛官方通知 PDF，已记录路径",
+      "gaps": [],
+      "claude_md": "比赛简介/CLAUDE.md",
+      "status": "已有"
+    },
+    {
+      "path": "docs",
+      "type": "documentation",
+      "language": "Markdown",
+      "entry_file": null,
+      "interface_files": [],
+      "test_dirs": [],
+      "config_files": [],
+      "data_model_files": [],
+      "important_paths": [
+        "docs/superpowers/specs/2026-05-06-ican-赛道6-备赛规划-design.md",
+        "docs/superpowers/plans/2026-05-06-ican-备赛实施计划.md"
+      ],
+      "coverage_summary": "两份文档已完整读取：备赛规划设计文档（产品定位/技术架构/评分策略/时间表）和实施计划（Task 1-9 含代码示例）",
+      "gaps": [],
+      "claude_md": "docs/CLAUDE.md",
+      "status": "已有"
+    },
+    {
+      "path": "hardware",
+      "type": "embedded-c",
+      "language": "C",
+      "entry_file": "hardware/main.c",
+      "interface_files": [],
+      "test_dirs": [],
+      "config_files": [],
+      "data_model_files": [],
+      "important_paths": [],
+      "coverage_summary": "目录尚未创建，设计意图已记录",
+      "gaps": [
+        "main.c 待创建（Task 2）",
+        "DS18B20 驱动待引入",
+        "PCF8591 驱动待引入"
+      ],
+      "claude_md": "hardware/CLAUDE.md",
+      "status": "待开发"
+    },
+    {
+      "path": "backend",
+      "type": "python-service",
+      "language": "Python",
+      "entry_file": "backend/server.py",
+      "interface_files": [
+        "backend/server.py"
+      ],
+      "test_dirs": [
+        "tests/"
+      ],
+      "config_files": [
+        "backend/requirements.txt",
+        "backend/.env"
+      ],
+      "data_model_files": [
+        "data.json（运行时生成）"
+      ],
+      "important_paths": [
+        "backend/serial_reader.py",
+        "backend/ai_analyzer.py",
+        "backend/data_store.py",
+        "backend/server.py"
+      ],
+      "coverage_summary": "目录尚未创建，接口规范与数据模型已从实施计划中提取",
+      "gaps": [
+        "所有 .py 文件待创建（Task 1/3/4/5）",
+        "requirements.txt 待创建",
+        ".env 待配置"
+      ],
+      "claude_md": "backend/CLAUDE.md",
+      "status": "待开发"
+    },
+    {
+      "path": "frontend",
+      "type": "static-web",
+      "language": "HTML/JS",
+      "entry_file": "frontend/index.html",
+      "interface_files": [],
+      "test_dirs": [],
+      "config_files": [],
+      "data_model_files": [],
+      "important_paths": [
+        "frontend/index.html",
+        "frontend/style.css",
+        "frontend/app.js"
+      ],
+      "coverage_summary": "目录尚未创建，页面结构与 API 消费方式已从实施计划中提取",
+      "gaps": [
+        "index.html / style.css / app.js 待创建（Task 6）"
+      ],
+      "claude_md": "frontend/CLAUDE.md",
+      "status": "待开发"
+    },
+    {
+      "path": "business",
+      "type": "documentation",
+      "language": "Markdown",
+      "entry_file": null,
+      "interface_files": [],
+      "test_dirs": [],
+      "config_files": [],
+      "data_model_files": [],
+      "important_paths": [
+        "business/plan_outline.md",
+        "business/script.md"
+      ],
+      "coverage_summary": "目录尚未创建，文档结构已从实施计划中提取",
+      "gaps": [
+        "plan_outline.md 待创建（Task 8）",
+        "script.md 待创建（Task 9）"
+      ],
+      "claude_md": "business/CLAUDE.md",
+      "status": "待开发"
+    },
+    {
+      "path": "tests",
+      "type": "test",
+      "language": "Python",
+      "entry_file": null,
+      "interface_files": [],
+      "test_dirs": [
+        "tests/"
+      ],
+      "config_files": [],
+      "data_model_files": [],
+      "important_paths": [
+        "tests/test_serial_reader.py",
+        "tests/test_ai_analyzer.py",
+        "tests/test_data_store.py"
+      ],
+      "coverage_summary": "目录尚未创建，测试用例已从实施计划中提取",
+      "gaps": [
+        "test_serial_reader.py 待创建（Task 1）",
+        "test_data_store.py 待创建（Task 3）",
+        "test_ai_analyzer.py 待创建（Task 4）"
+      ],
+      "claude_md": "tests/CLAUDE.md",
+      "status": "待开发"
+    }
+  ],
+  "global_gaps": [
+    "hardware/backend/frontend/business/tests 五个源代码模块均待创建",
+    "按实施计划 Task 1 开始：创建 backend/serial_reader.py 和 tests/test_serial_reader.py"
+  ],
+  "next_scan_priorities": [
+    "Task 1 完成后：扫描 backend/serial_reader.py 和 tests/test_serial_reader.py",
+    "Task 2 完成后：扫描 hardware/main.c",
+    "Task 3-5 完成后：扫描 backend/ 全部文件",
+    "Task 6 完成后：扫描 frontend/ 全部文件",
+    "Task 8-9 完成后：扫描 business/ 全部文件"
+  ],
+  "root_claude_md": "CLAUDE.md"
+}
