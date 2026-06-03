@@ -11,7 +11,7 @@ import logging
 import os
 import threading
 
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 
 from data_store import DataStore
@@ -26,6 +26,9 @@ CORS(app)
 PUSH_TOKEN = os.environ.get("PUSH_TOKEN", "")
 DATA_PATH = os.environ.get("CLOUD_DATA_PATH", os.path.join(os.path.dirname(__file__), "data.json"))
 MAX_RECORDS = int(os.environ.get("CLOUD_MAX_RECORDS", "500"))
+
+# 前端静态文件目录（与 backend/ 同级的 frontend/），单域名托管看板页面
+FRONTEND_DIR = os.path.join(os.path.dirname(__file__), "..", "frontend")
 
 store = DataStore(DATA_PATH, max_records=MAX_RECORDS)
 
@@ -74,3 +77,15 @@ def profile():
 @app.route("/api/health")
 def health():
     return jsonify({"status": "ok"})
+
+
+@app.route("/")
+def index():
+    """看板首页。"""
+    return send_from_directory(FRONTEND_DIR, "index.html")
+
+
+@app.route("/<path:filename>")
+def static_files(filename):
+    """前端静态资源（app.js / style.css / config.js）。"""
+    return send_from_directory(FRONTEND_DIR, filename)

@@ -205,7 +205,9 @@ void main()
 			cnt_sample = 0;
 			temp  = DS18B20_Read();
 			Ad_Read(0);                     /* 丢弃第一次（上次转换结果） */
-			light = Ad_Read(0);             /* 通道0 = 光敏电阻，当前值 */
+			/* 本板光敏电阻接分压下臂：原始 ADC 越暗越大、越亮越小。
+			   取反成"亮度"语义（越亮越大），与后端/前端"高=亮"约定一致。 */
+			light = 255 - Ad_Read(0);
 			printf("T:%.1f,L:%bu\r\n", temp, light);
 		}
 	}
