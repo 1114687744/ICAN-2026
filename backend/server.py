@@ -14,11 +14,12 @@ import random
 import threading
 import datetime
 import logging
+import atexit
 
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 
-from data_store import DataStore
+from data_store import create_store
 from ai_analyzer import analyze
 from serial_reader import read_serial
 import cloud_pusher
@@ -35,7 +36,11 @@ app.json.ensure_ascii = False
 CORS(app)
 
 DATA_PATH = os.path.join(os.path.dirname(__file__), "data.json")
-store = DataStore(DATA_PATH)
+# 设置 DATABASE_URL 走 PG，否则用 JSON 文件；max_records 防止演示期间无限增长
+store = create_store(DATA_PATH, max_records=2000)
+
+# 优雅关闭：PG 连接池有后台线程，进程退出时显式关一下避免 Python 3.14 的噪音报错
+atexit.register(store.close)
 
 # 仓库画像：由前端 POST /api/profile 设置，AI 分析时注入 prompt
 profile_lock = threading.Lock()
