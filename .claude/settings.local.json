@@ -47,7 +47,15 @@
       "Bash(/c/Users/31639/AppData/Local/Programs/Python/Python314/python -m pytest tests/ -v)",
       "Bash(PUSH_TOKEN=test-token-123 CLOUD_DATA_PATH=/tmp/cloud_data.json CLOUD_MAX_RECORDS=500 python -c \"from cloud_server import app; app.run\\(host='0.0.0.0', port=6000, use_reloader=False\\)\")",
       "Bash(CLOUD_API_BASE=http://localhost:6000 PUSH_TOKEN=test-token-123 SERIAL_PORT=MOCK FLASK_RUN_PORT=5000 python server.py)",
-      "Bash(command -v gh)"
+      "Bash(command -v gh)",
+      "Bash(grep -q \"^backend/\\\\.env$\" .gitignore)",
+      "Read(//d/31639/Documents/markdown/ICAN//**)",
+      "Read(//d/31639/Documents/markdown/**)",
+      "Bash(docker exec *)",
+      "Bash(/c/Users/31639/AppData/Local/Programs/Python/Python314/python -m pip install \"psycopg[binary]==3.2.3\" \"psycopg-pool==3.2.3\")",
+      "Bash(/c/Users/31639/AppData/Local/Programs/Python/Python314/python -m pip install \"psycopg[binary]>=3.2.10\" \"psycopg-pool>=3.2.3\")",
+      "Bash(/c/Users/31639/AppData/Local/Programs/Python/Python314/python -m pytest tests/test_data_store.py -v)",
+      "Bash(/c/Users/31639/AppData/Local/Programs/Python/Python314/python -c ' *)"
     ]
   },
   "hooks": {
